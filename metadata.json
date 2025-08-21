@@ -1,0 +1,6 @@
+
+{
+  "name": "映画レビューライター",
+  "description": "An application that generates professional reviews for movies and music in various tones using AI.",
+  "requestFramePermissions": []
+}
